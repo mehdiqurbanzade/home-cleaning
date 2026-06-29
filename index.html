@@ -1,1 +1,498 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>PureNest Cleaning | Premium House & Office Cleaning Services in the USA</title>
+<meta name="description" content="PureNest Cleaning delivers premium, insured home and office cleaning across the USA. Deep cleaning, move-in/out, Airbnb turnover & post-construction cleanup. Same-day booking available. Get a free quote today.">
+<meta name="keywords" content="house cleaning, home cleaning service, deep cleaning, move out cleaning, office cleaning, airbnb cleaning, post construction cleaning, maid service near me">
+<meta name="robots" content="index, follow">
+<meta name="author" content="PureNest Cleaning">
+<link rel="canonical" href="https://www.purenestcleaning.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="PureNest Cleaning | Premium Home & Office Cleaning Services">
+<meta property="og:description" content="Insured, background-checked cleaning professionals. Deep cleaning, move-in/out, Airbnb turnovers & more. Same-day cleaning available.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop">
+<meta property="og:url" content="https://www.purenestcleaning.com/">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon (inline SVG, no external request) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E6E4F'/%3E%3Cpath d='M18 33c0-9 6-17 14-17s14 8 14 17-6 15-14 15-14-6-14-15z' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3Cpath d='M27 31c0-4 2-7 5-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<!-- Preconnects for performance -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+
+<!-- Fonts: Fraunces (display) + Inter (body) -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+
+<!-- Local Business Schema (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "PureNest Cleaning",
+  "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop",
+  "@id": "https://www.purenestcleaning.com/",
+  "url": "https://www.purenestcleaning.com/",
+  "telephone": "+1-555-204-7788",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "128 Madison Avenue, Suite 400",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10016",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.7459,
+    "longitude": -73.9879
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "07:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday","Sunday"],
+      "opens": "08:00",
+      "closes": "18:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/purenestcleaning",
+    "https://www.instagram.com/purenestcleaning"
+  ],
+  "areaServed": "United States",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "812"
+  }
+}
+</script>
+
+<style>
+/* ============================================
+   PURENEST CLEANING — DESIGN TOKENS
+   ============================================ */
+:root{
+  --charcoal:#1C1F1E;
+  --charcoal-soft:#2A2E2C;
+  --white:#FFFFFF;
+  --emerald:#0E6E4F;
+  --emerald-deep:#0A5840;
+  --emerald-soft:#E8F2EC;
+  --gray-light:#F4F6F4;
+  --gray-mid:#6B7370;
+  --line:#E3E7E4;
+
+  --font-display:"Fraunces", Georgia, serif;
+  --font-body:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --container:1240px;
+  --radius-sm:8px;
+  --radius-md:16px;
+  --radius-lg:28px;
+
+  --shadow-sm:0 2px 10px rgba(28,31,30,0.06);
+  --shadow-md:0 14px 40px rgba(28,31,30,0.10);
+  --shadow-lg:0 24px 60px rgba(28,31,30,0.16);
+
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html{scroll-behavior:smooth;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+}
+
+body{
+  font-family:var(--font-body);
+  color:var(--charcoal);
+  background:var(--white);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:0 24px;
+}
+
+:focus-visible{
+  outline:2.5px solid var(--emerald);
+  outline-offset:3px;
+  border-radius:4px;
+}
+
+h1,h2,h3,h4{
+  font-family:var(--font-display);
+  font-weight:600;
+  line-height:1.12;
+  color:var(--charcoal);
+  letter-spacing:-0.01em;
+}
+
+h1{font-size:clamp(2.4rem,5vw,4.2rem); font-weight:600;}
+h2{font-size:clamp(1.9rem,3.4vw,2.75rem);}
+h3{font-size:1.3rem;}
+
+p{color:var(--gray-mid);}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:0.78rem;
+  font-weight:700;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--emerald);
+  margin-bottom:14px;
+  position:relative;
+}
+.eyebrow::after{
+  content:"";
+  display:inline-block;
+  width:34px;
+  height:2px;
+  background:var(--emerald);
+  border-radius:2px;
+  animation:wipe 1.4s var(--ease) both;
+}
+@keyframes wipe{
+  from{width:0; opacity:0;}
+  to{width:34px; opacity:1;}
+}
+
+.section-head{
+  max-width:640px;
+  margin-bottom:52px;
+}
+.section-head.center{margin-inline:auto; text-align:center;}
+.section-head p{margin-top:14px; font-size:1.05rem;}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:15px 30px;
+  border-radius:100px;
+  font-weight:600;
+  font-size:0.96rem;
+  white-space:nowrap;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), background .25s ease, color .25s ease;
+  will-change:transform;
+}
+.btn svg{flex-shrink:0;}
+
+.btn-primary{
+  background:var(--emerald);
+  color:var(--white);
+  box-shadow:0 10px 24px rgba(14,110,79,0.28);
+}
+.btn-primary:hover{
+  background:var(--emerald-deep);
+  transform:translateY(-3px);
+  box-shadow:0 16px 32px rgba(14,110,79,0.36);
+}
+
+.btn-outline{
+  background:transparent;
+  color:var(--charcoal);
+  border:1.5px solid var(--charcoal);
+}
+.btn-outline:hover{
+  background:var(--charcoal);
+  color:var(--white);
+  transform:translateY(-3px);
+}
+
+.btn-light{
+  background:var(--white);
+  color:var(--charcoal);
+}
+.btn-light:hover{
+  background:var(--emerald-soft);
+  transform:translateY(-3px);
+}
+
+.btn-block{width:100%;}
+.btn-sm{padding:12px 22px; font-size:0.88rem;}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.nav{
+  position:fixed;
+  top:0; left:0; right:0;
+  z-index:1000;
+  padding:20px 0;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:1.32rem;
+  color:var(--charcoal);
+  flex-shrink:0;
+}
+.logo-mark{
+  width:38px; height:38px;
+  background:var(--emerald);
+  border-radius:11px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+.logo-mark svg{width:21px;height:21px; fill: none; stroke: white; stroke-width: 3;}
+
+.nav-links{ display:flex; align-items:center; gap:34px; }
+.nav-links a{ font-size:0.95rem; font-weight:500; color:var(--charcoal-soft); position:relative; padding:4px 0; transition:color .25s ease; }
+.nav-links a:hover{color:var(--emerald);}
+
+.nav-actions{display:flex; align-items:center; gap:12px;}
+.nav-call{
+  display:flex; align-items:center; gap:8px; font-weight:600; font-size:0.93rem; color:var(--charcoal);
+  padding:10px 16px; border-radius:100px; border:1.5px solid var(--line); transition: all 0.25s;
+}
+.nav-call:hover{border-color:var(--emerald); background:var(--emerald-soft);}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero{ position:relative; padding:158px 0 100px; background:linear-gradient(180deg,var(--gray-light) 0%, var(--white) 100%); overflow:hidden; }
+.hero-inner{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:64px; align-items:center; }
+.hero-badges{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+.badge{ display:inline-flex; align-items:center; gap:7px; font-size:0.78rem; font-weight:600; color:var(--emerald-deep); background:var(--emerald-soft); padding:8px 14px; border-radius:100px; }
+.hero h1{margin-bottom:22px;}
+.hero h1 em{ font-style:italic; color:var(--emerald); font-weight:500; }
+.hero-sub{ font-size:1.15rem; max-width:520px; margin-bottom:36px; }
+.hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; margin-bottom:40px; }
+.hero-proof{ display:flex; align-items:center; gap:18px; }
+.stars{display:flex; gap:3px; color:#E8A33D;}
+.hero-proof-text{font-size:0.88rem; color:var(--gray-mid);}
+
+.hero-visual{ position:relative; border-radius:var(--radius-lg); overflow:hidden; aspect-ratio:4/5; box-shadow:var(--shadow-lg); isolation:isolate; }
+.hero-visual img{ width:100%;height:100%; object-fit:cover; }
+
+/* ============================================
+   SECTIONS & GRIDS
+   ============================================ */
+section{padding:100px 0;}
+.bg-light{background:var(--gray-light);}
+.bg-charcoal{background:var(--charcoal); color:var(--white);}
+.bg-charcoal h2, .bg-charcoal h3{color:var(--white);}
+.bg-charcoal p{color:rgba(255,255,255,0.68);}
+
+.services-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px; }
+.service-card{ background:var(--white); border:1px solid var(--line); border-radius:var(--radius-md); padding:36px 30px; transition:all .4s var(--ease); }
+.service-card:hover{ transform:translateY(-8px); box-shadow:var(--shadow-md); border-color: var(--emerald); }
+.service-icon{ width:56px;height:56px; background:var(--emerald-soft); border-radius:14px; display:flex;align-items:center;justify-content:center; margin-bottom:22px; }
+.service-icon svg{ width:26px; height:26px; fill: none; stroke: var(--emerald); stroke-width: 2; }
+.service-card h3{margin-bottom:10px;}
+
+/* ============================================
+   REVIEWS & FAQ COMPLETION
+   ============================================ */
+.reviews-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px; }
+.review-card{ background:var(--white); border-radius:var(--radius-md); padding:32px; border:1px solid var(--line); }
+.review-author{ display:flex; align-items:center; gap:12px; margin-top:15px; }
+.review-avatar{ width:44px; height:44px; border-radius:50%; background:var(--emerald); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+
+.faq-list{max-width:780px; margin:0 auto;}
+.faq-item{ border-bottom:1px solid var(--line); padding: 15px 0; }
+.faq-question{ width:100%; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:15px 4px; text-align:left; font-family:var(--font-display); font-size:1.15rem; font-weight:600; color:var(--charcoal); }
+.faq-icon{ flex-shrink:0; width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:bold; color: var(--emerald); }
+
+@media (max-width: 968px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+        </div>
+        <span>PureNest</span>
+      </div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:+15552047788" class="nav-call">
+          <span>Call (555) 204-7788</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-badges">
+          <span class="badge">Fully Licensed & Insured</span>
+          <span class="badge">Top Rated Maid Service</span>
+        </div>
+        <h1>Spotless Homes. <br><em>Zero Effort</em> On Your Part.</h1>
+        <p class="hero-sub">Premium, eco-friendly residential and commercial cleaning trusted by thousands of clients nationwide. Schedule your booking in under 60 seconds.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Book Same-Day Cleaning</a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+        <div class="hero-proof">
+          <div class="stars">★★★★★</div>
+          <div class="hero-proof-text">Trusted by <strong>800+ families</strong> across the USA.</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop" alt="Clean luxury living room">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES SECTION ============ -->
+  <section id="services" class="section bg-light">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow">Our Expertise</div>
+        <h2>Elite Cleaning Solutions</h2>
+        <p>Tailored services for homes, corporate spaces, and vacation rentals.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+          </div>
+          <h3>Deep House Cleaning</h3>
+          <p>Hand-wiping baseboards, sanitizing bathrooms, and eliminating dust from every hidden crevice.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <h3>Commercial & Office</h3>
+          <p>Maintain a pristine workplace environment that boosts employee morale and impresses corporate stakeholders.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+          </div>
+          <h3>Airbnb Turnovers</h3>
+          <p>Fast checkout checklists, laundry restocks, and 5-star standard preparation for your next guest arrival.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS SECTION ============ -->
+  <section id="reviews" class="section">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow">Client Feedback</div>
+        <h2>What Our Customers Say</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars" style="color: #E8A33D; margin-bottom: 10px;">★★★★★</div>
+          <p>"Absolutely flawless! The team arrived right on time and my house has never felt cleaner or smelled fresher."</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <strong>Sarah Jenkins</strong>
+              <span>New York, NY</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" style="color: #E8A33D; margin-bottom: 10px;">★★★★★</div>
+          <p>"Our tech startup workspace requires deep sanitation. PureNest has been managing our weekly cleaning perfectly."</p>
+          <div class="review-author">
+            <div class="review-avatar">M</div>
+            <div>
+              <strong>Marcus Brody</strong>
+              <span>Austin, TX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ SECTION ============ -->
+  <section id="faq" class="section bg-light">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow">Questions</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question">Are your cleaning specialists background-checked? <span class="faq-icon">+</span></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">What is your 200% Satisfaction Guarantee? <span class="faq-icon">+</span></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Do I need to supply cleaning products? <span class="faq-icon">+</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="background: var(--charcoal); color: white; text-align: center; padding: 40px 24px; border-top: 1px solid var(--line);">
+    <p style="color: rgba(255,255,255,0.7);">© 2026 PureNest Cleaning Services LLC. All rights reserved. Fully Insured & Bonded.</p>
+  </footer>
+
+</body>
+  </html>
+  
