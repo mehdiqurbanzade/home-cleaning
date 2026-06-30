@@ -11,7 +11,6 @@
 <meta name="author" content="PureNest Cleaning">
 <link rel="canonical" href="https://www.purenestcleaning.com/">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="PureNest Cleaning | Premium Home & Office Cleaning Services">
 <meta property="og:description" content="Insured, background-checked cleaning professionals. Deep cleaning, move-in/out, Airbnb turnovers & more. Same-day cleaning available.">
@@ -19,19 +18,15 @@
 <meta property="og:url" content="https://www.purenestcleaning.com/">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- Favicon (inline SVG, no external request) -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E6E4F'/%3E%3Cpath d='M18 33c0-9 6-17 14-17s14 8 14 17-6 15-14 15-14-6-14-15z' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3Cpath d='M27 31c0-4 2-7 5-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 
-<!-- Preconnects for performance -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 
-<!-- Fonts: Fraunces (display) + Inter (body) -->
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
 
-<!-- Local Business Schema (JSON-LD) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -83,9 +78,6 @@
 </script>
 
 <style>
-/* ============================================
-   PURENEST CLEANING — DESIGN TOKENS
-   ============================================ */
 :root{
   --charcoal:#1C1F1E;
   --charcoal-soft:#2A2E2C;
@@ -96,6 +88,8 @@
   --gray-light:#F4F6F4;
   --gray-mid:#6B7370;
   --line:#E3E7E4;
+  --whatsapp:#25D366;
+  --whatsapp-deep:#1DA851;
 
   --font-display:"Fraunces", Georgia, serif;
   --font-body:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -194,9 +188,6 @@ p{color:var(--gray-mid);}
 .section-head.center{margin-inline:auto; text-align:center;}
 .section-head p{margin-top:14px; font-size:1.05rem;}
 
-/* ============================================
-   BUTTONS
-   ============================================ */
 .btn{
   display:inline-flex;
   align-items:center;
@@ -243,12 +234,20 @@ p{color:var(--gray-mid);}
   transform:translateY(-3px);
 }
 
+.btn-whatsapp{
+  background:var(--whatsapp);
+  color:var(--white);
+  box-shadow:0 10px 24px rgba(37,211,102,0.28);
+}
+.btn-whatsapp:hover{
+  background:var(--whatsapp-deep);
+  transform:translateY(-3px);
+  box-shadow:0 16px 32px rgba(37,211,102,0.36);
+}
+
 .btn-block{width:100%;}
 .btn-sm{padding:12px 22px; font-size:0.88rem;}
 
-/* ============================================
-   NAVIGATION
-   ============================================ */
 .nav{
   position:fixed;
   top:0; left:0; right:0;
@@ -295,9 +294,13 @@ p{color:var(--gray-mid);}
 }
 .nav-call:hover{border-color:var(--emerald); background:var(--emerald-soft);}
 
-/* ============================================
-   HERO
-   ============================================ */
+.nav-whatsapp{
+  display:flex; align-items:center; gap:8px; font-weight:600; font-size:0.93rem; color:var(--white);
+  padding:10px 16px; border-radius:100px; background:var(--whatsapp); transition: all 0.25s;
+}
+.nav-whatsapp:hover{background:var(--whatsapp-deep); transform:translateY(-2px);}
+.nav-whatsapp svg{width:18px;height:18px; fill:var(--white);}
+
 .hero{ position:relative; padding:158px 0 100px; background:linear-gradient(180deg,var(--gray-light) 0%, var(--white) 100%); overflow:hidden; }
 .hero-inner{ display:grid; grid-template-columns:1.05fr 0.95fr; gap:64px; align-items:center; }
 .hero-badges{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
@@ -313,9 +316,6 @@ p{color:var(--gray-mid);}
 .hero-visual{ position:relative; border-radius:var(--radius-lg); overflow:hidden; aspect-ratio:4/5; box-shadow:var(--shadow-lg); isolation:isolate; }
 .hero-visual img{ width:100%;height:100%; object-fit:cover; }
 
-/* ============================================
-   SECTIONS & GRIDS
-   ============================================ */
 section{padding:100px 0;}
 .bg-light{background:var(--gray-light);}
 .bg-charcoal{background:var(--charcoal); color:var(--white);}
@@ -329,9 +329,6 @@ section{padding:100px 0;}
 .service-icon svg{ width:26px; height:26px; fill: none; stroke: var(--emerald); stroke-width: 2; }
 .service-card h3{margin-bottom:10px;}
 
-/* ============================================
-   REVIEWS & FAQ COMPLETION
-   ============================================ */
 .reviews-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:24px; }
 .review-card{ background:var(--white); border-radius:var(--radius-md); padding:32px; border:1px solid var(--line); }
 .review-author{ display:flex; align-items:center; gap:12px; margin-top:15px; }
@@ -339,8 +336,21 @@ section{padding:100px 0;}
 
 .faq-list{max-width:780px; margin:0 auto;}
 .faq-item{ border-bottom:1px solid var(--line); padding: 15px 0; }
-.faq-question{ width:100%; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:15px 4px; text-align:left; font-family:var(--font-display); font-size:1.15rem; font-weight:600; color:var(--charcoal); }
-.faq-icon{ flex-shrink:0; width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:bold; color: var(--emerald); }
+.faq-question{ width:100%; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:15px 4px; text-align:left; font-family:var(--font-display); font-size:1.15rem; font-weight:600; color:var(--charcoal); cursor:pointer; }
+.faq-icon{ flex-shrink:0; width:30px; height:30px; border-radius:50%; border:1.5px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:bold; color: var(--emerald); transition: transform 0.3s var(--ease); }
+.faq-item.active .faq-icon{ transform:rotate(45deg); background:var(--emerald); color:var(--white); border-color:var(--emerald); }
+
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.35s var(--ease), padding 0.35s var(--ease);
+  padding:0 4px;
+}
+.faq-item.active .faq-answer{
+  max-height:300px;
+  padding:0 4px 12px;
+}
+.faq-answer p{font-size:0.98rem; color:var(--gray-mid); line-height:1.7;}
 
 @media (max-width: 968px) {
   .hero-inner { grid-template-columns: 1fr; }
@@ -370,6 +380,10 @@ section{padding:100px 0;}
         <a href="tel:+15552047788" class="nav-call">
           <span>Call (555) 204-7788</span>
         </a>
+        <a href="https://wa.me/15552047788" target="_blank" rel="noopener" class="nav-whatsapp">
+          <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.93L2.05 22l5.3-1.39c1.44.79 3.06 1.2 4.69 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.19 1.25-1.95 1.41-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.18-4.95-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36s.38 0 .54.01c.18.01.41-.07.64.49.24.57.81 1.98.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.16.28.71 1.18 1.53 1.91 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.64-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.69-.17 1.37z"/></svg>
+          <span>WhatsApp</span>
+        </a>
       </div>
     </div>
   </nav>
@@ -385,7 +399,10 @@ section{padding:100px 0;}
         <h1>Spotless Homes. <br><em>Zero Effort</em> On Your Part.</h1>
         <p class="hero-sub">Premium, eco-friendly residential and commercial cleaning trusted by thousands of clients nationwide. Schedule your booking in under 60 seconds.</p>
         <div class="hero-ctas">
-          <a href="#contact" class="btn btn-primary">Book Same-Day Cleaning</a>
+          <a href="https://wa.me/15552047788" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.93L2.05 22l5.3-1.39c1.44.79 3.06 1.2 4.69 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.19 1.25-1.95 1.41-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.18-4.95-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36s.38 0 .54.01c.18.01.41-.07.64.49.24.57.81 1.98.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.16.28.71 1.18 1.53 1.91 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.64-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.69-.17 1.37z"/></svg>
+            Chat on WhatsApp
+          </a>
           <a href="#services" class="btn btn-outline">Our Services</a>
         </div>
         <div class="hero-proof">
@@ -477,22 +494,5 @@ section{padding:100px 0;}
       <div class="faq-list">
         <div class="faq-item">
           <div class="faq-question">Are your cleaning specialists background-checked? <span class="faq-icon">+</span></div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">What is your 200% Satisfaction Guarantee? <span class="faq-icon">+</span></div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question">Do I need to supply cleaning products? <span class="faq-icon">+</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOOTER ============ -->
-  <footer style="background: var(--charcoal); color: white; text-align: center; padding: 40px 24px; border-top: 1px solid var(--line);">
-    <p style="color: rgba(255,255,255,0.7);">© 2026 PureNest Cleaning Services LLC. All rights reserved. Fully Insured & Bonded.</p>
-  </footer>
-
-</body>
-  </html>
-  
+          <div class="faq-answer"><p>Yes — every PureNest cleaner goes through a thorough background check and identity verification before joining our team, so you can feel safe welcoming them into your home or office.</p></div>
+        </
