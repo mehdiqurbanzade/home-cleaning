@@ -356,6 +356,17 @@ section{padding:100px 0;}
   .hero-inner { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
+
+@media (max-width: 480px) {
+  .nav{ padding:14px 0; }
+  .logo span{ display:none; }
+  .nav-call, .nav-whatsapp{ padding:10px; width:42px; height:42px; justify-content:center; }
+  .nav-call span, .nav-whatsapp span{ display:none; }
+  .nav-actions{ gap:8px; }
+  .hero{ padding:128px 0 70px; }
+  .hero-ctas{ flex-direction:column; align-items:stretch; }
+  .hero-ctas .btn{ width:100%; }
+}
 </style>
 </head>
 
@@ -371,10 +382,10 @@ section{padding:100px 0;}
         <span>PureNest</span>
       </div>
       <div class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#why">Why Us</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
+        <a href="#services" onclick="event.preventDefault(); document.getElementById('services').scrollIntoView({behavior:'smooth'});">Services</a>
+        <a href="#why" onclick="event.preventDefault(); var el=document.getElementById('why'); if(el) el.scrollIntoView({behavior:'smooth'});">Why Us</a>
+        <a href="#reviews" onclick="event.preventDefault(); document.getElementById('reviews').scrollIntoView({behavior:'smooth'});">Reviews</a>
+        <a href="#faq" onclick="event.preventDefault(); document.getElementById('faq').scrollIntoView({behavior:'smooth'});">FAQ</a>
       </div>
       <div class="nav-actions">
         <a href="tel:+15552047788" class="nav-call">
@@ -403,7 +414,7 @@ section{padding:100px 0;}
             <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.93L2.05 22l5.3-1.39c1.44.79 3.06 1.2 4.69 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.78 14.16c-.24.68-1.19 1.25-1.95 1.41-.52.11-1.2.2-3.48-.75-2.92-1.21-4.8-4.18-4.95-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36s.38 0 .54.01c.18.01.41-.07.64.49.24.57.81 1.98.88 2.13.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.13.57.16.28.71 1.18 1.53 1.91 1.05.94 1.93 1.23 2.21 1.37.28.14.44.12.61-.07.17-.19.71-.83.9-1.11.19-.28.38-.23.64-.14.26.09 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.69-.17 1.37z"/></svg>
             Chat on WhatsApp
           </a>
-          <a href="#services" class="btn btn-outline">Our Services</a>
+          <a href="#services" onclick="event.preventDefault(); document.getElementById('services').scrollIntoView({behavior:'smooth'});" class="btn btn-outline">Our Services</a>
         </div>
         <div class="hero-proof">
           <div class="stars">★★★★★</div>
@@ -472,27 +483,4 @@ section{padding:100px 0;}
         <div class="review-card">
           <div class="stars" style="color: #E8A33D; margin-bottom: 10px;">★★★★★</div>
           <p>"Our tech startup workspace requires deep sanitation. PureNest has been managing our weekly cleaning perfectly."</p>
-          <div class="review-author">
-            <div class="review-avatar">M</div>
-            <div>
-              <strong>Marcus Brody</strong>
-              <span>Austin, TX</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FAQ SECTION ============ -->
-  <section id="faq" class="section bg-light">
-    <div class="container">
-      <div class="section-head center">
-        <div class="eyebrow">Questions</div>
-        <h2>Frequently Asked Questions</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <div class="faq-question">Are your cleaning specialists background-checked? <span class="faq-icon">+</span></div>
-          <div class="faq-answer"><p>Yes — every PureNest cleaner goes through a thorough background check and identity verification before joining our team, so you can feel safe welcoming them into your home or office.</p></div>
-        </
+          <div class="review-autho
